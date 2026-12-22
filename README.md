@@ -94,6 +94,7 @@
 * [CodeProject](https://codeproject.com) – CodeProject is a general web directory - treat as a minor backlink/citation, not a traffic channel.
 * [Pitchbook](https://pitchbook.com) – Pitchbook is a general web directory - treat as a minor backlink/citation, not a traffic channel.
 * [Fazier](https://fazier.com) – Product launch platform for startups with changelog tracking and user feedback.
+* [Tool Index](https://toolindex.net) – Curated directory of AI tools, SaaS and developer software.
 * [Tech in Asia](https://techinasia.com) – Tech in Asia is a general web directory - treat as a minor backlink/citation, not a traffic channel.
 * [Smart Customer](https://smartcustomer.com) – Smart Customer is a general web directory - treat as a minor backlink/citation, not a traffic channel.
 * [SaaSHub](https://saashub.com) – Software alternatives and reviews platform. Great for 'alternative to X' SEO positioning.
