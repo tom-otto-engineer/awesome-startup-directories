@@ -32,6 +32,7 @@
 * [Startup Digest: More Than Just a Newsletter | Techstars](https://techstars.com) – Startup Digest: More Than Just a Newsletter | Techstars is a community channel - participate authentically and add…
 * [LaunchIgniter](https://launchigniter.com) – Daily startup launch platform with featured spotlights and dofollow listings.
 * [FoundrList](https://foundrlist.com) – Founder-curated startup directory with category filters.
+* [CodeTrendy](https://codetrendy.com/) – Directory of new startups, dev tools and online products. Freemium listing options.
 * [Aura++](https://auraplusplus.com) – Maker launchpad that boosts your online aura with dofollow product listings.
 
 ---
