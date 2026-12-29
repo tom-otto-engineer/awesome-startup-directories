@@ -38,6 +38,7 @@
 
 ## 💡 Free Startup Directories
 
+* [Altworthy](https://altworthy.com/submit) – Free listings for software outside Big Tech ownership. Makers sign in by email and verify their domain.
 * [Google Business Profile](https://google.com) – Google Business Profile is for local brick-and-mortar businesses on Google Maps - not for listing SaaS or digital-only…
 * [Wikipedia](https://wikipedia.org) – Global encyclopedia. A notable Wikipedia article remains the strongest brand signal online.
 * [Pinterest](https://pinterest.com) – Visual discovery platform; pins remain a long-tail traffic source for design-led brands.
