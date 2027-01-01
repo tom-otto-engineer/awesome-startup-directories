@@ -97,6 +97,7 @@
 * [Tech in Asia](https://techinasia.com) – Tech in Asia is a general web directory - treat as a minor backlink/citation, not a traffic channel.
 * [Smart Customer](https://smartcustomer.com) – Smart Customer is a general web directory - treat as a minor backlink/citation, not a traffic channel.
 * [SaaSHub](https://saashub.com) – Software alternatives and reviews platform. Great for 'alternative to X' SEO positioning.
+* [AffiliList](https://www.affililist.com/submit) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 * [Turbo0](https://turbo0.com) – Curated software directory with paid placement and dofollow listings.
 
 ---
