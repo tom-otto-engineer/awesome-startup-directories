@@ -33,6 +33,7 @@
 * [LaunchIgniter](https://launchigniter.com) – Daily startup launch platform with featured spotlights and dofollow listings.
 * [FoundrList](https://foundrlist.com) – Founder-curated startup directory with category filters.
 * [Aura++](https://auraplusplus.com) – Maker launchpad that boosts your online aura with dofollow product listings.
+* [SponsorRadar](https://www.sponsorradar.io) – Free ($0) podcast and newsletter media-kit directory with 5,000+ indexed shows and 0%-commission direct sponsor booking.
 
 ---
 
